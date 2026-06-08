@@ -1,0 +1,24 @@
+    <html>
+         <head>
+             <script>
+             document.write("<table border='1'>");
+                           for (var i = 0; i < 10; i++) {
+                                document.write("<tr>");
+                                for (var j = 0; j < 10; j++) {
+                                            if ((i + j) % 2 == 0) {
+            document.write("<td bgcolor='navy' style='color:white'>" + (i * 10 + j) + "</td>");
+        } else {
+            document.write("<td bgcolor='white'>" + (i * 10 + j) + "</td>");
+        } 
+
+    }
+
+    document.write("</tr>");
+}
+
+document.write("</table>");
+           </script>
+        </head>
+     <body>
+  </body>
+</html>

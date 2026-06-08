@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+    <head>
+        <script>
+            function demo1() {
+                //document.write ("hello world")
+                alert ("welcome to java script")
+            }
+            function demo2() {
+                var a = confirm ("are you sure ?")
+                if (a == true) {
+                    alert ("record deleted")           
+                  }
+            }
+            function demo3() { 
+                var a = prompt ("enter no1")
+                var b = prompt ("enter no2")
+                var c = parseInt(a) + parseInt(b)
+                alert ("sum is " + c)
+            
+            }  
+        </script>
+    </head>
+    <body>
+       <input type="button" value="demo1" onclick="demo1()">
+       <input type="button" value="demo2" onclick="demo2()">    
+         <input type="button" value="demo3" onclick="demo3()">
+    </body> 
+</html>

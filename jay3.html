@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <script>
+            function dosum() {
+                var a = myfrm.txt1.value
+                var b = myfrm.txt2.value
+                var c = parseInt(a) + parseInt(b)
+                myfrm.ans.value = "sum is " + c
+            }
+            function dosub() {
+                var a = myfrm.txt1.value
+                var b = myfrm.txt2.value
+                var c = parseInt(a) - parseInt(b)
+                myfrm.ans.value = "sub is " + c
+            }
+             function domul() {
+                var a = myfrm.txt1.value
+                var b = myfrm.txt2.value
+                var c = parseInt(a) * parseInt(b)
+                myfrm.ans.value = "mul is " + c
+            }
+             function dodiv() {
+                var a = myfrm.txt1.value
+                var b = myfrm.txt2.value
+                var c = parseInt(a) / parseInt(b)
+                myfrm.ans.value = "div is " + c
+            }
+        </script>
+        <body>
+            <form name="myfrm">
+                <input type="text" name="txt1"> 
+                <input type="text" name="txt2">
+                <input type="button" value="sum" onclick="dosum()">
+                <input type="text" name="ans">
+            </form>
+        </body>
+</html>
